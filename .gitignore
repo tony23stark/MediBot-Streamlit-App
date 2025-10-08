@@ -1,0 +1,19 @@
+# Environment variables
+# Never commit this file!
+.env
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Generated vectorstore data
+# This can be large and should be regenerated from source PDFs.
+vectorstore/
+
+# Virtual environment folder (created by pipenv, venv, etc.)
+.venv/
+
+# IDE/Editor specific files
+.idea/
+.vscode/
+*.swp
